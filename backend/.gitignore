@@ -1,0 +1,94 @@
+# Maven构建输出
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Maven包装器和临时文件
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing-data.json
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# 构建输出目录
+build/
+out/
+bin/
+dist/
+
+# 打包文件
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 日志文件
+*.log
+logs/
+!**/src/main/**/logs/
+!**/src/test/**/logs/
+
+# VS Code特定配置
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# VS Code工作区文件
+*.code-workspace
+
+# 本地历史文件
+.history/
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 环境配置文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 应用配置文件（允许resources目录下的配置文件）
+application.properties
+application-*.properties
+!/src/main/resources/application.properties
+!/src/main/resources/application-*.properties
+
+# 测试相关
+test-output/
+*.jfr
+*.hprof
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# 其他IDE的配置文件（防止其他开发者使用不同IDE时产生冲突）
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.metadata
+.classpath
+.project
+.settings/
+.factorypath
